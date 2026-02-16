@@ -1,0 +1,5 @@
+{
+  "name": "월별 매출 대시보드",
+  "description": "CSV 데이터를 분석하여 월별 매출 트렌드와 상세 통계를 한눈에 시각화하는 전문적인 대시보드입니다.",
+  "requestFramePermissions": []
+}
